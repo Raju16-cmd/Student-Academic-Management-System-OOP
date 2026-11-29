@@ -1,0 +1,5 @@
+SANJIVANI UNIVERSITY - OOP ACADEMIC REPORT
+PRN: 2126UMLM1169 | Name: Sandula Rajasekhar | Dept: AIML
+Place: Anantapuram | DOB: 2009-07-11
+Average Marks: 95.0 | Grade: A+ | Average Attendance: 98.0%
+  - CS109 - PYTHON (4 cr): Marks=95.0/100, Attendance=98.0%
